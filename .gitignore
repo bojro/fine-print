@@ -5,3 +5,10 @@ video/build/
 .venv/
 CLAUDE.md
 research/
+video/*.mp4
+video/fv/
+video/anim/*.mp4
+video/anim/*.log
+video/anim/chk/
+video/anim/track.wav
+video/anim/index.cream.html

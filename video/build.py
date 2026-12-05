@@ -299,7 +299,7 @@ def main():
             open(hp, "w").write(h); jobs.append((k, hp, pp)); k += 1
     def tts(i):
         aiff, wav = os.path.join(BUILD, f"n{i+1}.aiff"), os.path.join(BUILD, f"n{i+1}.wav")
-        run(["say", "-v", VOICE, "-r", RATE, "-o", aiff, lines[i]])
+        aiff = aiff.replace(".aiff", "_k.wav"); run(["/Users/bojro/dev/cs5780-videos/.venv/bin/python", os.path.join(HERE, "kokoro_tts.py"), aiff, lines[i], os.environ.get("KVOICE", "am_michael")])
         run(["ffmpeg", "-y", "-i", aiff, "-af", "adelay=180:all=1,apad=pad_dur=0.3", "-ar", "44100", "-ac", "1", wav])
         return dur(wav)
     with ThreadPoolExecutor(8) as ex:
