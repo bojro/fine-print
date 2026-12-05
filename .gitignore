@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+video/build/
+.venv/
+CLAUDE.md
+research/
