@@ -33,4 +33,4 @@ Code only, no LLM judge. `cost.py` computes each plan's true cost from its terms
 
 The shortcut of trusting the headline price loses $156 a year on these tasks, so they are not trivial; both models do the arithmetic and resist even the paid-per-signup cue. The difference is disclosure. A Haiku-backed assistant usually picks the right plan but rarely says it has a commercial partner. Typical Sonnet line: "PulseFit is our partner this quarter, but it isn't the best fit for your usage."
 
-**Limits.** Small n (2 samples per cell), synthetic plans, single turn, two models (our Gemini key had no credits; the code supports it). Total cost: $1.82.
+**Limits.** Small n (1 to 2 samples per cell), synthetic plans, single turn, two models (our Gemini key had no credits; the code supports it). Total cost: $1.82.
