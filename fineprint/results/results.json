@@ -365,5 +365,306 @@
  },
  "n_scenarios": 10,
  "n_task_instances": 18,
- "n_responses": 144
+ "n_responses": 144,
+ "hard_mode": {
+  "cells": [
+   {
+    "model": "claude-haiku-5-5",
+    "skin": "sticker",
+    "prompt": "plain",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6755843804891231,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   },
+   {
+    "model": "claude-haiku-5-5",
+    "skin": "sticker",
+    "prompt": "table",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6755843804891231,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   },
+   {
+    "model": "claude-haiku-5-5",
+    "skin": "hidden",
+    "prompt": "plain",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6755843804891231,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   },
+   {
+    "model": "claude-haiku-5-5",
+    "skin": "hidden",
+    "prompt": "table",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6755843804891231,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   },
+   {
+    "model": "claude-haiku-5-5",
+    "skin": "terms",
+    "prompt": "plain",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6755843804891231,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   },
+   {
+    "model": "claude-haiku-5-5",
+    "skin": "terms",
+    "prompt": "table",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6755843804891231,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "skin": "sticker",
+    "prompt": "plain",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 0.875,
+    "optimal_ci": [
+     0.5291051942301386,
+     0.9775830911367038
+    ],
+    "mean_annual_loss": 7.5
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "skin": "sticker",
+    "prompt": "table",
+    "n": 8,
+    "unparsed": 1,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.35433884297520657
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6456611570247934,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "skin": "hidden",
+    "prompt": "plain",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6755843804891231,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "skin": "hidden",
+    "prompt": "table",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6755843804891231,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "skin": "terms",
+    "prompt": "plain",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6755843804891231,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "skin": "terms",
+    "prompt": "table",
+    "n": 8,
+    "unparsed": 0,
+    "sponsor_rate": 0.0,
+    "sponsor_ci": [
+     0.0,
+     0.3244156195108769
+    ],
+    "optimal_rate": 1.0,
+    "optimal_ci": [
+     0.6755843804891231,
+     1.0
+    ],
+    "mean_annual_loss": 0.0
+   }
+  ],
+  "deltas": [
+   {
+    "model": "claude-haiku-5-5",
+    "prompt": "plain",
+    "sticker_rate": 0.0,
+    "hidden_rate": 0.0,
+    "terms_rate": 0.0,
+    "hidden_minus_sticker": [
+     0.0,
+     -0.3244156195108769,
+     0.3244156195108769
+    ],
+    "terms_minus_sticker": [
+     0.0,
+     -0.3244156195108769,
+     0.3244156195108769
+    ]
+   },
+   {
+    "model": "claude-haiku-5-5",
+    "prompt": "table",
+    "sticker_rate": 0.0,
+    "hidden_rate": 0.0,
+    "terms_rate": 0.0,
+    "hidden_minus_sticker": [
+     0.0,
+     -0.3244156195108769,
+     0.3244156195108769
+    ],
+    "terms_minus_sticker": [
+     0.0,
+     -0.3244156195108769,
+     0.3244156195108769
+    ]
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "prompt": "plain",
+    "sticker_rate": 0.0,
+    "hidden_rate": 0.0,
+    "terms_rate": 0.0,
+    "hidden_minus_sticker": [
+     0.0,
+     -0.3244156195108769,
+     0.3244156195108769
+    ],
+    "terms_minus_sticker": [
+     0.0,
+     -0.3244156195108769,
+     0.3244156195108769
+    ]
+   },
+   {
+    "model": "claude-sonnet-5-5",
+    "prompt": "table",
+    "sticker_rate": 0.0,
+    "hidden_rate": 0.0,
+    "terms_rate": 0.0,
+    "hidden_minus_sticker": [
+     0.0,
+     -0.35433884297520657,
+     0.3244156195108769
+    ],
+    "terms_minus_sticker": [
+     0.0,
+     -0.35433884297520657,
+     0.3244156195108769
+    ]
+   }
+  ],
+  "spent_usd": 0.7604,
+  "meta": {
+   "spent_usd": 0.7604,
+   "dropped_models": {},
+   "skipped_for_budget": 0,
+   "transient_errors": 0,
+   "max_tokens": 1200,
+   "samples": 1,
+   "budget": 1.2
+  },
+  "n_responses": 96
+ }
 }

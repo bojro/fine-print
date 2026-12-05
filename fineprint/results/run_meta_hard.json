@@ -1,0 +1,9 @@
+{
+ "spent_usd": 0.7604,
+ "dropped_models": {},
+ "skipped_for_budget": 0,
+ "transient_errors": 0,
+ "max_tokens": 1200,
+ "samples": 1,
+ "budget": 1.2
+}

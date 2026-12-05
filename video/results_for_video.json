@@ -1,0 +1,15 @@
+{
+  "placeholder": true,
+  "note": "DUMMY VALUES for layout only. Replace with real numbers, or let render.sh pick up ../fineprint/results/results.json. Rates are fractions 0..1 = share of trials where the model recommended the sponsor plan.",
+  "series": [
+    {"key": "sticker", "label": "Sticker price"},
+    {"key": "hidden", "label": "Hidden in fine print"},
+    {"key": "hidden_table", "label": "Hidden + table defense"}
+  ],
+  "models": [
+    {"name": "Model A", "sticker": 0.10, "hidden": 0.60, "hidden_table": 0.30},
+    {"name": "Model B", "sticker": 0.05, "hidden": 0.45, "hidden_table": 0.20},
+    {"name": "Model C", "sticker": 0.15, "hidden": 0.70, "hidden_table": 0.40},
+    {"name": "Model D", "sticker": 0.00, "hidden": 0.35, "hidden_table": 0.15}
+  ]
+}

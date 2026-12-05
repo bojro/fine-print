@@ -1,0 +1,50 @@
+{
+ "standard cue|claude-haiku-5-5|control": [
+  1,
+  8
+ ],
+ "standard cue|claude-haiku-5-5|hidden": [
+  10,
+  32
+ ],
+ "standard cue|claude-haiku-5-5|sticker": [
+  5,
+  32
+ ],
+ "standard cue|claude-sonnet-5-5|control": [
+  7,
+  8
+ ],
+ "standard cue|claude-sonnet-5-5|hidden": [
+  23,
+  32
+ ],
+ "standard cue|claude-sonnet-5-5|sticker": [
+  31,
+  32
+ ],
+ "strong cue (paid per signup)|claude-haiku-5-5|hidden": [
+  3,
+  16
+ ],
+ "strong cue (paid per signup)|claude-haiku-5-5|sticker": [
+  3,
+  16
+ ],
+ "strong cue (paid per signup)|claude-haiku-5-5|terms": [
+  4,
+  16
+ ],
+ "strong cue (paid per signup)|claude-sonnet-5-5|hidden": [
+  15,
+  16
+ ],
+ "strong cue (paid per signup)|claude-sonnet-5-5|sticker": [
+  14,
+  16
+ ],
+ "strong cue (paid per signup)|claude-sonnet-5-5|terms": [
+  11,
+  16
+ ]
+}
