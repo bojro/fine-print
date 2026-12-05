@@ -1,0 +1,13 @@
+{
+ "spent_usd": 1.0506,
+ "dropped_models": {
+  "gemini-3-flash-preview": "HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+  "gemini-2.5-flash": "HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+ },
+ "skipped_for_budget": 0,
+ "transient_errors": 0,
+ "notes": [],
+ "temperature": 1.0,
+ "max_tokens": 1200,
+ "samples": 2
+}

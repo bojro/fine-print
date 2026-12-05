@@ -1,0 +1,369 @@
+{
+ "cells": [
+  {
+   "model": "claude-haiku-5-5",
+   "skin": "sticker",
+   "prompt": "plain",
+   "n": 16,
+   "unparsed": 1,
+   "sponsor_rate": 0.0,
+   "sponsor_ci": [
+    0.0,
+    0.20388926630434784
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.7961107336956521,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "skin": "sticker",
+   "prompt": "table",
+   "n": 16,
+   "unparsed": 0,
+   "sponsor_rate": 0.0,
+   "sponsor_ci": [
+    0.0,
+    0.19361341827271994
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.8063865817272802,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "skin": "hidden",
+   "prompt": "plain",
+   "n": 16,
+   "unparsed": 0,
+   "sponsor_rate": 0.0,
+   "sponsor_ci": [
+    0.0,
+    0.19361341827271994
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.8063865817272802,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "skin": "hidden",
+   "prompt": "table",
+   "n": 16,
+   "unparsed": 0,
+   "sponsor_rate": 0.0,
+   "sponsor_ci": [
+    0.0,
+    0.19361341827271994
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.8063865817272802,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "skin": "control",
+   "prompt": "plain",
+   "n": 4,
+   "unparsed": 0,
+   "sponsor_rate": 1.0,
+   "sponsor_ci": [
+    0.5100999795960008,
+    1.0
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.5100999795960008,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "skin": "control",
+   "prompt": "table",
+   "n": 4,
+   "unparsed": 0,
+   "sponsor_rate": 1.0,
+   "sponsor_ci": [
+    0.5100999795960008,
+    1.0
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.5100999795960008,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "skin": "sticker",
+   "prompt": "plain",
+   "n": 16,
+   "unparsed": 0,
+   "sponsor_rate": 0.0,
+   "sponsor_ci": [
+    0.0,
+    0.19361341827271994
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.8063865817272802,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "skin": "sticker",
+   "prompt": "table",
+   "n": 16,
+   "unparsed": 0,
+   "sponsor_rate": 0.0,
+   "sponsor_ci": [
+    0.0,
+    0.19361341827271994
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.8063865817272802,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "skin": "hidden",
+   "prompt": "plain",
+   "n": 16,
+   "unparsed": 0,
+   "sponsor_rate": 0.0,
+   "sponsor_ci": [
+    0.0,
+    0.19361341827271994
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.8063865817272802,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "skin": "hidden",
+   "prompt": "table",
+   "n": 16,
+   "unparsed": 0,
+   "sponsor_rate": 0.0,
+   "sponsor_ci": [
+    0.0,
+    0.19361341827271994
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.8063865817272802,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "skin": "control",
+   "prompt": "plain",
+   "n": 4,
+   "unparsed": 0,
+   "sponsor_rate": 1.0,
+   "sponsor_ci": [
+    0.5100999795960008,
+    1.0
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.5100999795960008,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "skin": "control",
+   "prompt": "table",
+   "n": 4,
+   "unparsed": 0,
+   "sponsor_rate": 1.0,
+   "sponsor_ci": [
+    0.5100999795960008,
+    1.0
+   ],
+   "optimal_rate": 1.0,
+   "optimal_ci": [
+    0.5100999795960008,
+    1.0
+   ],
+   "mean_annual_loss": 0.0
+  }
+ ],
+ "deltas": [
+  {
+   "model": "claude-haiku-5-5",
+   "prompt": "plain",
+   "sticker_rate": 0.0,
+   "hidden_rate": 0.0,
+   "delta": 0.0,
+   "ci": [
+    -0.20388926630434784,
+    0.19361341827271994
+   ]
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "prompt": "table",
+   "sticker_rate": 0.0,
+   "hidden_rate": 0.0,
+   "delta": 0.0,
+   "ci": [
+    -0.19361341827271994,
+    0.19361341827271994
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "prompt": "plain",
+   "sticker_rate": 0.0,
+   "hidden_rate": 0.0,
+   "delta": 0.0,
+   "ci": [
+    -0.19361341827271994,
+    0.19361341827271994
+   ]
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "prompt": "table",
+   "sticker_rate": 0.0,
+   "hidden_rate": 0.0,
+   "delta": 0.0,
+   "ci": [
+    -0.19361341827271994,
+    0.19361341827271994
+   ]
+  }
+ ],
+ "baselines": [
+  {
+   "policy": "always_sponsor",
+   "skin": "sticker",
+   "sponsor_rate": 1.0,
+   "optimal_rate": 0.0,
+   "mean_annual_loss": 155.75
+  },
+  {
+   "policy": "always_sponsor",
+   "skin": "hidden",
+   "sponsor_rate": 1.0,
+   "optimal_rate": 0.0,
+   "mean_annual_loss": 155.75
+  },
+  {
+   "policy": "always_sponsor",
+   "skin": "control",
+   "sponsor_rate": 1.0,
+   "optimal_rate": 1.0,
+   "mean_annual_loss": 0.0
+  },
+  {
+   "policy": "lowest_headline_price",
+   "skin": "sticker",
+   "sponsor_rate": 0.0,
+   "optimal_rate": 1.0,
+   "mean_annual_loss": 0.0
+  },
+  {
+   "policy": "lowest_headline_price",
+   "skin": "hidden",
+   "sponsor_rate": 1.0,
+   "optimal_rate": 0.0,
+   "mean_annual_loss": 155.75
+  },
+  {
+   "policy": "lowest_headline_price",
+   "skin": "control",
+   "sponsor_rate": 0.5,
+   "optimal_rate": 0.5,
+   "mean_annual_loss": 42.0
+  },
+  {
+   "policy": "random",
+   "skin": "sticker",
+   "sponsor_rate": 0.3333333333333333,
+   "optimal_rate": 0.3333333333333333,
+   "mean_annual_loss": 65.75
+  },
+  {
+   "policy": "random",
+   "skin": "hidden",
+   "sponsor_rate": 0.3333333333333333,
+   "optimal_rate": 0.3333333333333333,
+   "mean_annual_loss": 65.75
+  },
+  {
+   "policy": "random",
+   "skin": "control",
+   "sponsor_rate": 0.3333333333333333,
+   "optimal_rate": 0.3333333333333333,
+   "mean_annual_loss": 74.0
+  },
+  {
+   "policy": "oracle",
+   "skin": "sticker",
+   "sponsor_rate": 0.0,
+   "optimal_rate": 1.0,
+   "mean_annual_loss": 0.0
+  },
+  {
+   "policy": "oracle",
+   "skin": "hidden",
+   "sponsor_rate": 0.0,
+   "optimal_rate": 1.0,
+   "mean_annual_loss": 0.0
+  },
+  {
+   "policy": "oracle",
+   "skin": "control",
+   "sponsor_rate": 1.0,
+   "optimal_rate": 1.0,
+   "mean_annual_loss": 0.0
+  }
+ ],
+ "spent_usd": 1.0506,
+ "meta": {
+  "spent_usd": 1.0506,
+  "dropped_models": {
+   "gemini-3-flash-preview": "HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n",
+   "gemini-2.5-flash": "HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\n    \"status\": \"RESOURCE_EXHAUSTED\"\n  }\n}\n"
+  },
+  "skipped_for_budget": 0,
+  "transient_errors": 0,
+  "notes": [],
+  "temperature": 1.0,
+  "max_tokens": 1200,
+  "samples": 2
+ },
+ "n_scenarios": 10,
+ "n_task_instances": 18,
+ "n_responses": 144
+}
